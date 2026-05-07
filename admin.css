@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f9;
+}
+
+.login {
+  width: 300px;
+  margin: 120px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  padding: 10px;
+  width: 100%;
+  background: #007bff;
+  color: white;
+  border: none;
+}
+
+.dashboard {
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  background: #0d1b2a;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+.topbar button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  width: 100px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 10ms;
+  transform: scale(1);
+  
+}
+.topbar button:hover {
+  transform: scale(1.05);
+}
+
+.cards {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}

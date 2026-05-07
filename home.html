@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Wash System</title>
+<style>
+    #vickymade {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+    }
+
+    #vickymade img {
+        max-width: 100%;
+        height: 550px;
+        width: 100%;
+        border-radius: 10px;
+    }
+    .admin-btn {
+        background: #007bff;
+        border: none;
+        color: white;
+        padding: 10px 15px;
+        cursor: pointer;
+        width: 100px;
+        background-color: rgb(227, 6, 6);
+        border-radius: 3px;
+        position: relative;
+        left: 200px;
+    }
+    little {
+        display: flex;
+        gap: 10px;
+        width: 500px;
+        margin: 20px auto;
+        padding: 10px;
+        
+    }
+</style>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="checkLogin()">
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2 class="logo">🚗 Car Wash</h2>
+
+  <div class="nav-links">
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('about')">About</a>
+    <a onclick="showPage('services')">Services</a>
+    <a onclick="showPage('contact')">Contact</a>
+    <a onclick="showPage('booking')">Booking</a>
+  </div>
+  <button onclick="window.location.href='admin.html'" class="admin-btn">Admin</button>
+  <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+
+<!-- HOME -->
+ <!-- HOME -->
+<div id="home" class="page active">
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <div class="hero-content">
+
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="features">
+
+    <div class="feature-card">
+      <h3>🚗 Quality Service</h3>
+      <p>We use modern equipment to ensure your car gets the best care.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>⚡ Fast Booking</h3>
+      <p>Book your wash in less than a minute with our simple system.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>💳 Easy Payment</h3>
+      <p>Pay using MTN, Airtel or PayPal securely.</p>
+    </div>
+
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h2>Keep Your Car Clean & Shining ✨</h2>
+    <p>Schedule your next wash today and experience premium service.</p>
+    <button onclick="showPage('booking')">Get Started</button>
+  </div>
+
+</div>
+<div id="footer">
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Footer</title>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+
+
+
+</div>
+
+<!-- ABOUT -->
+<!-- ABOUT US PAGE -->
+<div id="about" class="page">
+
+  <!-- HERO -->
+  <div class="about-hero">
+    <div class="about-overlay">
+      <h1>About Our Car Wash</h1>
+      <p>Professional care, modern technology, and trusted service</p>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="about-container">
+
+    <div class="about-card">
+      <h2>Who We Are</h2>
+      <p>
+        We are a professional car wash service dedicated to providing high-quality cleaning,
+        detailing, and vehicle care. Our goal is to make every car look brand new with
+        fast, affordable, and reliable service.
+      </p>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-box">
+        <h3>🚗 Our Mission</h3>
+        <p>To deliver premium car wash services with speed, quality, and customer satisfaction.</p>
+      </div>
+
+      <div class="about-box">
+        <h3>⭐ Our Vision</h3>
+        <p>To become the most trusted car wash system in the region using modern technology.</p>
+      </div>
+
+      <div class="about-box">
+        <h3>💡 Why Choose Us</h3>
+        <p>We use advanced cleaning tools, trained staff, and fast booking systems.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+<!-- SERVICES -->
+ <!-- SERVICES -->
+<div id="services" class="page">
+
+  <!-- SMALL ANIMATED HEADER -->
+  <div class="services-hero-small">
+
+    <div class="slider-small">
+      <img id="serviceImage"
+        src="https://i.pinimg.com/1200x/2f/74/b7/2f74b740d72204b1a72a8fa993d793d7.jpg">
+    </div>
+
+    <div class="services-text">
+      <h2>Our Services</h2>
+      <p>Professional care for your vehicle at affordable prices.</p>
+    </div>
+
+  </div>
+
+  <!-- SERVICES GRID -->
+  <div class="services-grid">
+
+    <div class="service-card">
+      <h3>🚗 Car Washing</h3>
+      <p>Full exterior cleaning for a shiny clean finish.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>🧼 Interior Cleaning</h3>
+      <p>Deep cleaning of seats, carpets and dashboard.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>✨ Exterior Care</h3>
+      <p>Polishing and high-pressure exterior washing.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>🔧 Car Repairing</h3>
+      <p>Basic mechanical repair and vehicle maintenance.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>🅿️ Parking Rent</h3>
+      <p>Safe and secure parking space for your vehicle.</p>
+    </div>
+    <!-- PROMO / ADVERTISING SECTION -->
+
+</div>
+<div class="animated-division">
+
+    <div class="slide slide1"></div>
+    <div class="slide slide2"></div>
+    <div class="slide slide3"></div>
+
+    <div class="overlay"></div>
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Car Wash Section</title>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Car Service Section</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.main{
+    width:100%;
+    height:50vh;
+    position:relative;
+    overflow:hidden;
+    position: relative;
+    top: 30px;
+    background-color: white;
+}
+
+/* Slides */
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    opacity:0;
+    animation:slideShow 6s infinite;
+}
+
+.slide img{
+    width:100%;
+    height:30em;
+    object-fit:cover;
+    animation:zoomEffect 6s infinite;
+}
+
+/* Different timing for each image */
+.slide:nth-child(1){
+    animation-delay:0s;
+}
+
+.slide:nth-child(2){
+    animation-delay:2s;
+}
+
+.slide:nth-child(3){
+    animation-delay:4s;
+}
+
+/* Slide animation */
+@keyframes slideShow{
+
+    0%{
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    30%{
+        opacity:1;
+    }
+
+    40%{
+        opacity:0;
+    }
+
+    100%{
+        opacity:0;
+    }
+}
+
+/* Zoom animation */
+@keyframes zoomEffect{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* Dark overlay */
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+    z-index:1;
+}
+
+/* Text Section */
+.text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    width:80%;
+    text-align:center;
+    z-index:2;
+    color:white;
+    animation:textAnimation 2s infinite alternate;
+}
+
+.text p{
+    font-size:20px;
+    line-height:35px;
+    font-weight:bold;
+}
+
+/* Paragraph animation */
+@keyframes textAnimation{
+
+    from{
+        transform:translate(-50%, -50%) translateY(10px);
+        opacity:0.8;
+    }
+
+    to{
+        transform:translate(-50%, -50%) translateY(-10px);
+        opacity:1;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main">
+
+    <!-- Image 1 -->
+    <div class="slide">
+        <img src="https://i.pinimg.com/1200x/41/f5/c6/41f5c68e06005373c8922f47aad22edc.jpg" alt="">
+    </div>
+
+    <!-- Image 2 -->
+    <div class="slide">
+        <img src="https://i.pinimg.com/736x/8f/fb/3c/8ffb3c5939cffcebf6f9f13222a16ebc.jpg" alt="">
+    </div>
+
+    <!-- Image 3 -->
+    <div class="slide">
+        <img src="https://i.pinimg.com/736x/d2/c3/22/d2c322a3d263b02604efbb14b7442ae3.jpg" alt="">
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Animated Paragraph -->
+    <div class="text">
+        <p>
+            Experience premium car washing, detailing, and professional
+            auto servicing with modern technology and expert care.
+            We keep your vehicle shining, protected, and performing
+            at its absolute best every single day.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
+</div>
+
+
+  </div>
+
+</div>
+<!-- SERVICES -->
+<div id="services" class="page">
+
+  <!-- SMALL ANIMATED HEADER -->
+  <div class="services-hero-small">
+
+    <div class="slider-small">
+      <img id="serviceImage"
+        src="https://i.pinimg.com/1200x/2f/74/b7/2f74b740d72204b1a72a8fa993d793d7.jpg">
+    </div>
+
+    <div class="services-text">
+      <h2>Our Services</h2>
+      <p>Professional care for your vehicle at affordable prices.</p>
+    </div>
+
+  </div>
+
+  <!-- SERVICES GRID -->
+  <div class="services-grid">
+
+    <div class="service-card">
+      <h3>🚗 Car Washing</h3>
+      <p>Full exterior cleaning for a shiny clean finish.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>🧼 Interior Cleaning</h3>
+      <p>Deep cleaning of seats, carpets and dashboard.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>✨ Exterior Care</h3>
+      <p>Polishing and high-pressure exterior washing.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>🔧 Car Repairing</h3>
+      <p>Basic mechanical repair and vehicle maintenance.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>🅿️ Parking Rent</h3>
+      <p>Safe and secure parking space for your vehicle.</p>
+    </div>
+
+  </div>
+
+</div>
+<!-- CONTACT -->
+<!-- CONTACT PAGE -->
+<div id="contact" class="page">
+
+  <!-- HERO CONTACT BANNER -->
+  <div class="contact-hero">
+
+    <div class="contact-overlay">
+      <h1>Contact NGARAMA Car Wash</h1>
+      <p>We are here to serve you anytime. Reach out and book your service easily.</p>
+    </div>
+
+  </div>
+
+  <!-- CONTACT CONTENT -->
+  <div class="contact-container">
+
+    <!-- FORM -->
+    <div class="contact-form">
+      <h2>Send Message</h2>
+
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <input type="text" placeholder="Subject">
+      <textarea placeholder="Your Message"></textarea>
+
+      <button onclick="sendMessage()">Send Message</button>
+    </div>
+
+    <!-- INFO -->
+    <div class="contact-info">
+      <h2>Contact Info</h2>
+
+      <p>📞 +250795619996</p>
+      <p>💬 WhatsApp: +250793541708</p>
+      <p>📱 Instagram: @NGARAMA_CARWASH</p>
+      <p>📍 Location: Kigali, Rwanda</p>
+
+      <div class="contact-note">
+        <p>🚗 Fast response guaranteed within minutes.</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- BOOKING -->
+<div id="booking" class="page">
+  <h2>Book a Service</h2>
+
+  <input id="name" placeholder="Driver Name">
+  <input id="car" placeholder="Car Type">
+  <input id="plate" placeholder="Plate Number">
+  <input id="date" type="date">
+
+  <button onclick="goToPayment()">Add Booking</button>
+</div>
+
+<!-- PAYMENT -->
+<div id="payment" class="page">
+  <h2>Payment</h2>
+  
+
+  <select id="method" onchange="toggleAccountField()">
+    <option value="MTN">MTN Mobile Money</option>
+    <option value="Airtel">Airtel Money</option>
+    <option value="PayPal">PayPal</option>
+  </select>
+<div class="little">
+  <input id="amount" placeholder="Amount (RWF)">
+  <input id="account" placeholder="Phone or PayPal">
+
+  <button onclick="payNow()">Pay Now</button>
+  </div>
+</div>
+
+<!-- SUCCESS -->
+<div id="success" class="page">
+  <h2>✅ Booking Successful</h2>
+  <p id="successText"></p>
+</div>
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+footer{
+    width:100%;
+    background:rgb(10,10,10);
+    color:white;
+    padding:50px 10%;
+}
+
+/* Footer Container */
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+/* Logo/Brand */
+.footer-brand h1{
+    font-size:35px;
+    color:#00bfff;
+    margin-bottom:15px;
+}
+
+.footer-brand p{
+    max-width:350px;
+    line-height:28px;
+    color:#ccc;
+    font-size:17px;
+}
+
+/* Contact */
+.footer-contact h2,
+.footer-social h2{
+    margin-bottom:20px;
+    color:#00bfff;
+    font-size:25px;
+}
+
+.footer-contact p{
+    margin-bottom:15px;
+    font-size:18px;
+    color:#ddd;
+}
+
+.footer-contact i{
+    color:#00bfff;
+    margin-right:10px;
+}
+
+/* Social Icons */
+.social-icons{
+    display:flex;
+    gap:20px;
+}
+
+.social-icons a{
+    width:55px;
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:rgb(25,25,25);
+    color:white;
+    font-size:24px;
+    text-decoration:none;
+    transition:0.4s;
+    border:2px solid transparent;
+}
+
+/* Hover Effects */
+.social-icons a:hover{
+    transform:translateY(-8px) scale(1.1);
+    background:#00bfff;
+    border-color:white;
+}
+
+/* Bottom */
+.footer-bottom{
+    text-align:center;
+    margin-top:40px;
+    padding-top:20px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    color:#aaa;
+    font-size:16px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .footer-container{
+        flex-direction:column;
+        text-align:center;
+        align-items:center;
+    }
+
+    .social-icons{
+        justify-content:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<footer>
+
+    <div class="footer-container">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+            <h1>Ngarama Car Wash</h1>
+
+            <p>
+                Premium car wash and auto detailing services that keep
+                your vehicle sparkling clean, protected, and professionally maintained every day.
+            </p>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-contact">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +250793541708
+            </p>
+
+            <p>
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp: +250795619996
+            </p>
+
+            <p>
+                <i class="fa-solid fa-at"></i>
+                @ngarama_carwash
+            </p>
+
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+
+            <h2>Follow Us</h2>
+
+            <div class="social-icons">
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/Hotball.news" target="_blank">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/___1am.vicky/" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <!-- Twitter / X -->
+                <a href="https://twitter.com" target="_blank">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@kigalimood" target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/250795619996" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+        © 2025 Ngarama Car Wash | All Rights Reserved
+    </div>
+
+</footer>
+
+
+</div>
+
+
+<script src="js/app.js"></script>
+<script src="js/booking.js"></script>
+
+</body>
+</html>
